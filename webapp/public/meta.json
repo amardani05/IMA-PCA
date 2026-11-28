@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:12:36.479909Z",
+  "generated_at": "2026-11-28T19:13:02.579116Z",
   "universe_size": 605,
   "n_portfolio": 20,
   "financials_count": 161,
@@ -8,16 +8,16 @@
   "pca": {
     "n_components": 4,
     "variance_explained": [
-      0.1560901382107025,
-      0.12202024226040026,
-      0.1120444686299249,
-      0.09471870436618973
+      0.15689639683034723,
+      0.12085031553552203,
+      0.11273471456110917,
+      0.09468190051484171
     ],
     "cumulative_variance": [
-      0.1560901382107025,
-      0.27811038047110276,
-      0.39015484910102766,
-      0.4848735534672174
+      0.15689639683034723,
+      0.27774671236586923,
+      0.3904814269269784,
+      0.4851633274418201
     ],
     "pc_labels": {
       "PC1": "Valuation Stress",
@@ -28,16 +28,16 @@
   },
   "clustering": {
     "k": 3,
-    "silhouette": 0.3265397579031354,
+    "silhouette": 0.3204487155738293,
     "style_labels": {
       "0": "Crowded / Volatile",
-      "1": "Crowded / Volatile (2)",
-      "2": "Core"
+      "1": "Core",
+      "2": "Crowded / Volatile (2)"
     },
     "risk_rank": {
-      "2": 0,
-      "1": 1,
-      "0": 2
+      "1": 0,
+      "0": 1,
+      "2": 2
     }
   },
   "tier_order": [
@@ -52,20 +52,20 @@
   },
   "style_order": [
     "Core",
-    "Crowded / Volatile (2)",
-    "Crowded / Volatile"
+    "Crowded / Volatile",
+    "Crowded / Volatile (2)"
   ],
   "style_colors": {
     "Core": "#4a7fb5",
-    "Crowded / Volatile (2)": "#8a63bf",
-    "Crowded / Volatile": "#c05621"
+    "Crowded / Volatile": "#8a63bf",
+    "Crowded / Volatile (2)": "#c05621"
   },
   "data_freshness": {
     "prices": {
-      "updated_at": "2026-11-27T20:08:57.913129Z"
+      "updated_at": "2026-11-28T19:02:19.460108Z"
     },
     "fundamentals": {
-      "updated_at": "2026-11-21T18:18:19.673381Z"
+      "updated_at": "2026-11-28T19:11:18.855439Z"
     },
     "sec_filings": null,
     "short_interest_note": "exchange-published on a ~2-week lag"
