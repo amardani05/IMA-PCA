@@ -207,7 +207,6 @@ FIVN,"Five9, Inc.",Information Technology,Application Software
 FIZZ,National Beverage Corp.,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
 FLO,Flowers Foods,Consumer Staples,Packaged Foods & Meats
 FMC,FMC Corporation,Materials,Fertilizers & Agricultural Chemicals
-FORM,"FormFactor, Inc.",Information Technology,Semiconductor Materials & Equipment
 FOXF,Fox Factory,Consumer Discretionary,Automotive Parts & Equipment
 FRSH,Freshworks,Information Technology,Application Software
 FRPT,Freshpet,Consumer Staples,Packaged Foods & Meats
@@ -390,6 +389,7 @@ OFG,OFG Bancorp,Financials,Regional Banks
 OGN,Organon & Co.,Health Care,Pharmaceuticals
 OI,"O-I Glass, Inc.",Materials,"Metal, Glass & Plastic Containers"
 OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services
+OLN,Olin Corporation,Materials,Diversified Chemicals
 OMCL,Omnicell,Health Care,Health Care Technology
 OPLN,"OPENLANE, Inc.",Industrials,Diversified Support Services
 OSIS,"OSI Systems, Inc.",Information Technology,Electronic Equipment & Instruments
@@ -443,7 +443,6 @@ PTON,"Peloton Interactive, Inc.",Consumer Discretionary,Leisure Products
 PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants
 QDEL,QuidelOrtho,Health Care,Health Care Supplies
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services
-QRVO,Qorvo,Information Technology,Semiconductors
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software
 RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments
@@ -583,6 +582,7 @@ WERN,Werner Enterprises,Industrials,Cargo Ground Transportation
 WGO,"Winnebago Industries, Inc.",Consumer Discretionary,Automobile Manufacturers
 WHD,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services
 WINA,Winmark,Consumer Discretionary,Other Specialty Retail
+WK,Workiva,Information Technology,Application Software
 WKC,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing
 WLY,John Wiley & Sons,Communication Services,Publishing
 WOR,Worthington Enterprises,Industrials,Building Products
