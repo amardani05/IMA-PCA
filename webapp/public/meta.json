@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:27:44.772827Z",
+  "generated_at": "2026-12-17T17:22:49.112475Z",
   "universe_size": 606,
   "n_portfolio": 20,
   "financials_count": 162,
@@ -8,27 +8,27 @@
   "pca": {
     "n_components": 4,
     "variance_explained": [
-      0.14747869445889633,
-      0.13567642413312833,
-      0.10288882820227954,
-      0.0951876015995103
+      0.1508324768439465,
+      0.1340861329307688,
+      0.0984118179643762,
+      0.09503708527057916
     ],
     "cumulative_variance": [
-      0.14747869445889633,
-      0.2831551185920247,
-      0.3860439467943042,
-      0.4812315483938145
+      0.1508324768439465,
+      0.2849186097747153,
+      0.3833304277390915,
+      0.4783675130096706
     ],
     "pc_labels": {
       "PC1": "Valuation Stress",
       "PC2": "Financial Health",
-      "PC3": "Financial Health",
+      "PC3": "Market Sentiment",
       "PC4": "Financial Health"
     }
   },
   "clustering": {
     "k": 3,
-    "silhouette": 0.2635661070063972,
+    "silhouette": 0.2614186335338286,
     "style_labels": {
       "0": "Core",
       "1": "Crowded / Volatile",
@@ -62,7 +62,7 @@
   },
   "data_freshness": {
     "prices": {
-      "updated_at": "2026-12-16T20:24:57.355034Z"
+      "updated_at": "2026-12-17T17:19:10.792253Z"
     },
     "fundamentals": {
       "updated_at": "2026-12-16T20:25:00.090968Z"
