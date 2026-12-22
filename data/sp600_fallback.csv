@@ -5,7 +5,6 @@ AAT,American Assets Trust,Real Estate,Diversified REITs
 ABCB,Ameris Bancorp,Financials,Regional Banks
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services
-ABR,Arbor Realty Trust,Financials,Mortgage REITs
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities
 ACIW,ACI Worldwide,Information Technology,Application Software
@@ -58,6 +57,7 @@ ATEN,"A10 Networks, Inc.",Information Technology,Systems Software
 ATMU,Atmus Filtration Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components
 AUB,"Atlantic Union Bankshares, Corp.",Financials,Regional Banks
 AVA,Avista Corporation,Utilities,Multi-Utilities
+AVPT,AvePoint,Information Technology,Systems Software
 AWI,"Armstrong World Industries, Inc.",Industrials,Building Products
 AWR,American States Water Company,Utilities,Water Utilities
 AX,"Axos Financial, Inc.",Financials,Regional Banks
@@ -219,7 +219,6 @@ GBX,"The Greenbrier Companies, Inc.",Industrials,Construction Machinery & Heavy 
 GEO,"GEO Group, Inc.",Industrials,Environmental & Facilities Services
 GFF,Griffon Corporation,Industrials,Building Products
 GIII,"G-III Apparel Group, Ltd.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
-GKOS,Glaukos Corp.,Health Care,Health Care Equipment
 GNL,"Global Net Lease, Inc.",Real Estate,Diversified REITs
 GNW,"Genworth Financial, Inc.",Financials,Multi-line Insurance
 GO,Grocery Outlet,Consumer Staples,Food Retail
@@ -255,6 +254,7 @@ HTH,Hilltop Holdings Inc.,Financials,Regional Banks
 HTLD,"Heartland Express, Inc.",Industrials,Cargo Ground Transportation
 HTO,H2O America,Utilities,Water Utilities
 HUBG,"Hub Group, Inc.",Industrials,Air Freight & Logistics
+HURN,Huron Consulting Group,Industrials,Research & Consulting Services
 HWKN,"Hawkins, Inc.",Materials,Commodity Chemicals
 HZO,"MarineMax, Inc.",Consumer Discretionary,Other Specialty Retail
 IART,Integra Lifesciences Holdings,Health Care,Health Care Equipment
@@ -263,7 +263,6 @@ ICHR,"Ichor Holdings, Ltd.",Information Technology,Semiconductor Materials & Equ
 ICUI,ICU Medical,Health Care,Health Care Supplies
 IIPR,"Innovative Industrial Properties, Inc.",Real Estate,Industrial REITs
 INDB,Independent Bank Corp.,Financials,Regional Banks
-INDV,Indivior,Health Care,Pharmaceuticals
 INSP,"Inspire Medical Systems, Inc.",Health Care,Health Care Equipment
 INSW,"International Seaways, Inc.",Energy,Oil & Gas Storage & Transportation
 INVA,"Innoviva, Inc.",Health Care,Pharmaceuticals
@@ -310,6 +309,7 @@ LKQ,LKQ Corporation,Consumer Discretionary,Distributors
 LMAT,LeMaitre Vascular,Health Care,Health Care Equipment
 LNC,Lincoln Financial,Financials,Multi-line Insurance
 LNN,Lindsay Corporation,Materials,Agricultural & Farm Machinery
+LOAR,"Loar Holdings, Inc.",Industrials,Aerospace & Defense
 LPG,Dorian LPG Ltd.,Energy,Oil & Gas Storage & Transportation
 LQDA,Liquidia Corporation,Health Care,Pharmaceuticals
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services
@@ -318,7 +318,6 @@ LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs
 LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats
-LXP,Lexington Realty Trust,Real Estate,Diversified REITs
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation
 LZ,"LegalZoom.com, Inc.",Industrials,Research & Consulting Services
 LZB,"La-Z-Boy, Inc.",Consumer Discretionary,Home Furnishings
@@ -337,6 +336,7 @@ MD,Pediatrix Medical Group,Health Care,Health Care Services
 MDU,"MDU Resources Group, Inc.",Utilities,Multi-Utilities
 MFP,"Midera Food Processing, Inc.",Industrials,Industrial Machinery & Supplies & Components
 MGEE,"MGE Energy, Inc.",Utilities,Electric Utilities
+MGRC,McGrath RentCorp,Industrials,Environmental & Facilities Services
 MGY,"Magnolia Oil & Gas, Corp.",Energy,Oil & Gas Exploration & Production
 MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings
 MHO,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding
@@ -351,6 +351,7 @@ MRP,"Millrose Properties, Inc.",Real Estate,Single-Family Residential REITs
 MRTN,"Marten Transport, Ltd.",Industrials,Cargo Ground Transportation
 MSEX,Middlesex Water Company,Utilities,Water Utilities
 MSGK,MSG Knickerbockers Corp.,Communication Services,Movies & Entertainment
+MSGR,MSG Rangers Corp.,Communication Services,Movies & Entertainment
 MTCH,Match Group,Communication Services,Interactive Media & Services
 MTH,Meritage Homes Corporation,Consumer Discretionary,Homebuilding
 MTRN,Materion Corp.,Materials,Diversified Metals & Mining
@@ -444,7 +445,6 @@ PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants
 QDEL,QuidelOrtho,Health Care,Health Care Supplies
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software
-RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments
 RCUS,"Arcus Biosciences, Inc.",Health Care,Biotechnology
 RDN,"Radian Group, Inc.",Financials,Property & Casualty Insurance
@@ -509,7 +509,7 @@ STBA,"S&T Bancorp, Inc.",Financials,Regional Banks
 STC,Stewart Information Services Corporation,Financials,Property & Casualty Insurance
 STEP,StepStone Group,Financials,Asset Management & Custody Banks
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Education Services
-SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals
+SUPN,"Supernus, Inc",Health Care,Pharmaceuticals
 SXI,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components
 SXT,Sensient Technologies,Materials,Specialty Chemicals
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production
