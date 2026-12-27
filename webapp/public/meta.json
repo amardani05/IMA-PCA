@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:58:56.675218Z",
+  "generated_at": "2026-12-27T17:30:52.933954Z",
   "universe_size": 606,
   "n_portfolio": 20,
   "financials_count": 160,
@@ -8,16 +8,16 @@
   "pca": {
     "n_components": 4,
     "variance_explained": [
-      0.15862344850185087,
-      0.1259525436855506,
-      0.09737198875410218,
-      0.09234845397214862
+      0.15863988395269257,
+      0.12589656151308404,
+      0.09715844777831915,
+      0.09253583377295634
     ],
     "cumulative_variance": [
-      0.15862344850185087,
-      0.2845759921874015,
-      0.3819479809415037,
-      0.4742964349136523
+      0.15863988395269257,
+      0.2845364454657766,
+      0.3816948932440958,
+      0.4742307270170521
     ],
     "pc_labels": {
       "PC1": "Valuation Stress",
@@ -28,15 +28,15 @@
   },
   "clustering": {
     "k": 3,
-    "silhouette": 0.2995815276466898,
+    "silhouette": 0.292444696669603,
     "style_labels": {
-      "0": "Crowded / Volatile",
-      "1": "Core",
-      "2": "High-Multiple Growth"
+      "0": "Balance-Sheet Stress",
+      "1": "High-Multiple Growth",
+      "2": "Core"
     },
     "risk_rank": {
-      "1": 0,
-      "2": 1,
+      "2": 0,
+      "1": 1,
       "0": 2
     }
   },
@@ -53,16 +53,16 @@
   "style_order": [
     "Core",
     "High-Multiple Growth",
-    "Crowded / Volatile"
+    "Balance-Sheet Stress"
   ],
   "style_colors": {
     "Core": "#4a7fb5",
     "High-Multiple Growth": "#8a63bf",
-    "Crowded / Volatile": "#c05621"
+    "Balance-Sheet Stress": "#c05621"
   },
   "data_freshness": {
     "prices": {
-      "updated_at": "2026-12-26T16:56:57.025964Z"
+      "updated_at": "2026-12-27T17:28:55.506129Z"
     },
     "fundamentals": {
       "updated_at": "2026-12-24T17:54:27.974952Z"
