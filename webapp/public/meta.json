@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:30:52.933954Z",
+  "generated_at": "2026-12-28T21:41:24.893205Z",
   "universe_size": 606,
   "n_portfolio": 20,
   "financials_count": 160,
@@ -8,16 +8,16 @@
   "pca": {
     "n_components": 4,
     "variance_explained": [
-      0.15863988395269257,
-      0.12589656151308404,
-      0.09715844777831915,
-      0.09253583377295634
+      0.15858149269209154,
+      0.12582434432607742,
+      0.09721814474126357,
+      0.09270493638330955
     ],
     "cumulative_variance": [
-      0.15863988395269257,
-      0.2845364454657766,
-      0.3816948932440958,
-      0.4742307270170521
+      0.15858149269209154,
+      0.28440583701816896,
+      0.3816239817594325,
+      0.4743289181427421
     ],
     "pc_labels": {
       "PC1": "Valuation Stress",
@@ -28,16 +28,16 @@
   },
   "clustering": {
     "k": 3,
-    "silhouette": 0.292444696669603,
+    "silhouette": 0.2997451330130211,
     "style_labels": {
-      "0": "Balance-Sheet Stress",
-      "1": "High-Multiple Growth",
+      "0": "High-Multiple Growth",
+      "1": "Balance-Sheet Stress",
       "2": "Core"
     },
     "risk_rank": {
       "2": 0,
-      "1": 1,
-      "0": 2
+      "0": 1,
+      "1": 2
     }
   },
   "tier_order": [
@@ -62,7 +62,7 @@
   },
   "data_freshness": {
     "prices": {
-      "updated_at": "2026-12-27T17:28:55.506129Z"
+      "updated_at": "2026-12-28T21:39:37.882676Z"
     },
     "fundamentals": {
       "updated_at": "2026-12-24T17:54:27.974952Z"
