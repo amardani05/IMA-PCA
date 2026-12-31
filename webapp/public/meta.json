@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:18:22.414562Z",
+  "generated_at": "2026-12-31T19:07:49.959289Z",
   "universe_size": 606,
   "n_portfolio": 20,
   "financials_count": 160,
@@ -8,31 +8,31 @@
   "pca": {
     "n_components": 4,
     "variance_explained": [
-      0.15524771261234696,
-      0.12556508935102856,
-      0.09746618447731559,
-      0.09439980287049068
+      0.15680186264145182,
+      0.1278956638205985,
+      0.0997806331440037,
+      0.09437496356847548
     ],
     "cumulative_variance": [
-      0.15524771261234696,
-      0.28081280196337555,
-      0.37827898644069113,
-      0.4726787893111818
+      0.15680186264145182,
+      0.2846975264620503,
+      0.384478159606054,
+      0.4788531231745295
     ],
     "pc_labels": {
       "PC1": "Valuation Stress",
       "PC2": "Financial Health",
-      "PC3": "Market Sentiment",
+      "PC3": "Financial Health",
       "PC4": "Market Sentiment"
     }
   },
   "clustering": {
     "k": 3,
-    "silhouette": 0.27897431995482497,
+    "silhouette": 0.2735464630699022,
     "style_labels": {
-      "0": "Core",
-      "1": "High-Multiple Growth",
-      "2": "Balance-Sheet Stress"
+      "0": "High-Multiple Growth",
+      "1": "Core",
+      "2": "Crowded / Volatile"
     },
     "risk_rank": {
       "0": 0,
@@ -51,21 +51,21 @@
     "Elevated": "#b3001b"
   },
   "style_order": [
-    "Core",
     "High-Multiple Growth",
-    "Balance-Sheet Stress"
+    "Core",
+    "Crowded / Volatile"
   ],
   "style_colors": {
-    "Core": "#4a7fb5",
-    "High-Multiple Growth": "#8a63bf",
-    "Balance-Sheet Stress": "#c05621"
+    "High-Multiple Growth": "#4a7fb5",
+    "Core": "#8a63bf",
+    "Crowded / Volatile": "#c05621"
   },
   "data_freshness": {
     "prices": {
-      "updated_at": "2026-12-30T23:16:48.715767Z"
+      "updated_at": "2026-12-31T18:57:36.474958Z"
     },
     "fundamentals": {
-      "updated_at": "2026-12-24T17:54:27.974952Z"
+      "updated_at": "2026-12-31T19:06:23.067967Z"
     },
     "sec_filings": null,
     "short_interest_note": "exchange-published on a ~2-week lag"
